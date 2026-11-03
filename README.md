@@ -11,10 +11,10 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/KenNisaka"><img src="https://raw.githubusercontent.com/MrKrysion/MrKrysion/main/badges/linkedin.svg" height="40" alt="LinkedIn"></a>
-  <a href="https://instagram.com/KenNisaka"><img src="https://raw.githubusercontent.com/MrKrysion/MrKrysion/main/badges/instagram.svg" height="40" alt="Instagram"></a>
-  <a href="https://youtube.com/@Krysion"><img src="https://raw.githubusercontent.com/MrKrysion/MrKrysion/main/badges/youtube.svg" height="40" alt="YouTube"></a>
-  <a href="https://x.com/MrKrysion"><img src="https://raw.githubusercontent.com/MrKrysion/MrKrysion/main/badges/x.svg" height="40" alt="X"></a>
+  <a href="https://linkedin.com/in/KenNisaka" title="LinkedIn"><img src="https://raw.githubusercontent.com/MrKrysion/MrKrysion/main/badges/linkedin.svg" height="40" alt="LinkedIn"></a>
+  <a href="https://instagram.com/KenNisaka" title="Instagram"><img src="https://raw.githubusercontent.com/MrKrysion/MrKrysion/main/badges/instagram.svg" height="40" alt="Instagram"></a>
+  <a href="https://youtube.com/@Krysion" title="YouTube"><img src="https://raw.githubusercontent.com/MrKrysion/MrKrysion/main/badges/youtube.svg" height="40" alt="YouTube"></a>
+  <a href="https://x.com/MrKrysion" title="X"><img src="https://raw.githubusercontent.com/MrKrysion/MrKrysion/main/badges/x.svg" height="40" alt="X"></a>
 </p>
 
 ## What I've made
