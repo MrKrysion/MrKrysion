@@ -29,7 +29,7 @@
     <td><b><a href="https://travel.nisaka.net">Travel Journal</a></b><br>Track and visualise the countries and cities you've visited around the world.</td>
   </tr>
   <tr>
-    <td width="72" align="center"><a href="https://xoxd.nisaka.net"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.nisaka.net/xoxd/logo.svg"><img src="https://www.nisaka.net/xoxd/logo-ink.svg" width="56" height="56" alt="XOXD"></picture></a></td>
+    <td width="72" align="center"><a href="https://xoxd.nisaka.net"><img src="logos/xoxd-dark.svg#gh-dark-mode-only" width="56" height="56" alt="XOXD"><img src="logos/xoxd-light.svg#gh-light-mode-only" width="56" height="56" alt="XOXD"></a></td>
     <td><b><a href="https://xoxd.nisaka.net">XOXD</a></b> · <a href="https://play.google.com/store/apps/details?id=com.nisaka.xoxd">Google Play</a><br>Tic Tac Toe with a twist: only your last three marks count. Think ahead, stay sharp, outwit your opponent.</td>
   </tr>
   <tr>
