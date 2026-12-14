@@ -29,7 +29,7 @@
     <td><b><a href="https://travel.nisaka.net">Travel Journal</a></b><br>Track and visualise the countries and cities you've visited around the world.</td>
   </tr>
   <tr>
-    <td width="72" align="center"><a href="https://xoxd.nisaka.net"><img src="https://www.nisaka.net/assets/projects/xoxd.svg" width="56" height="56" alt="XOXD"></a></td>
+    <td width="72" align="center"><a href="https://xoxd.nisaka.net"><img src="https://www.nisaka.net/xoxd/logo.svg#gh-dark-mode-only" width="56" height="56" alt="XOXD"><img src="https://www.nisaka.net/xoxd/logo-ink.svg#gh-light-mode-only" width="56" height="56" alt="XOXD"></a></td>
     <td><b><a href="https://xoxd.nisaka.net">XOXD</a></b> · <a href="https://play.google.com/store/apps/details?id=com.nisaka.xoxd">Google Play</a><br>Tic Tac Toe with a twist: only your last three marks count. Think ahead, stay sharp, outwit your opponent.</td>
   </tr>
   <tr>
@@ -37,8 +37,8 @@
     <td><b><a href="https://play.google.com/store/apps/details?id=com.nisaka.funnybird">Funnybird</a></b> · <a href="https://play.google.com/store/apps/details?id=com.nisaka.funnybird">Google Play</a><br>Guide the Funnybird through the pipes! A fun tap-to-jump game for Android.</td>
   </tr>
   <tr>
-    <td width="72" align="center"><a href="https://discord.com/users/848554935758225448"><img src="https://www.nisaka.net/assets/projects/uni.webp" width="56" height="56" alt="Uni"></a></td>
-    <td><b><a href="https://discord.com/users/848554935758225448">Uni</a></b><br>All-in-one Discord bot with games, tools, and conversational AI.</td>
+    <td width="72" align="center"><a href="https://discord.com/users/848554935758225448"><img src="https://www.nisaka.net/assets/projects/uni.svg" width="56" height="56" alt="Uni"></a></td>
+    <td><b><a href="https://discord.com/users/848554935758225448">Uni</a></b><br>All-in-one Discord bot with games, music, tools, and conversational AI.</td>
   </tr>
   <tr>
     <td width="72" align="center"><a href="https://peridot.nisaka.net"><img src="https://www.nisaka.net/assets/projects/peridot.webp" width="56" height="56" alt="Peridot"></a></td>
